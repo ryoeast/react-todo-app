@@ -1,0 +1,48 @@
+redirectsOrigin = "config"
+plugins = []
+headers = []
+
+[dev]
+command = "npm run dev"
+targetPort = 5173.0
+publish = "dist"
+framework = "vite"
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "/home/thang/.hermes/hermes-agent/todo-app/dist"
+publishOrigin = "config"
+commandOrigin = "config"
+base = "/home/thang/.hermes/hermes-agent/todo-app"
+command = "npm run build"
+
+[build.environment]
+NODE_VERSION = "20"
+NODE_ENV = "production"
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200.0
+force = false
+
+[redirects.query]
+
+[redirects.conditions]
+
+[redirects.headers]
